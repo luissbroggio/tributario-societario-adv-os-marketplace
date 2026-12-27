@@ -170,11 +170,15 @@ A modelagem de carga tributaria DEVE considerar o regime vigente no ano do fato 
 | Ano | Regime PIS/COFINS | Observacao |
 |-----|------------------|------------|
 | 2026 | PIS/COFINS vigentes; CBS 0,9% / IBS 0,1% destacados (sem cobranca) | Modelagem normal 2026 |
-| 2027 | CBS cheia. PIS e COFINS EXTINTOS. | Refazer modelo com CBS |
+| 2027, ate 28/02 | PIS/COFINS vigentes; CBS 10,4% / IBS 0,1% destacados (sem cobranca) | Manter o modelo PIS/COFINS |
+| 2027, a partir de 01/03 | CBS 10,4% e IBS 0,1% cobrados. PIS e COFINS EXTINTOS. | Refazer modelo com CBS; no ano de 2027, somar os dois periodos |
 | 2028+ | Transicao CBS/IBS — [VERIFICAR percentuais na LC 214/2025] | Atualizar anualmente |
 
+> Inicio da cobranca em 01/03/2027: comunicado conjunto RFB/CGIBS de 23/12/2026, por acordo no STF ainda sujeito a
+> referendo do Plenario `[VERIFICAR]`. A LC 214/2025 ainda traz 01/01/2027. Detalhe em `reforma-tributaria-transicao`.
+
 > **Para anos 2027+, acionar `reforma-tributaria-transicao` (Tier 4)** antes de fechar o
-> comparativo de regimes, pois as aliquotas de PIS/COFINS (extintos) e CBS/IBS alteram
+> comparativo de regimes, pois as aliquotas de PIS/COFINS (extintos a partir de 01/03/2027) e CBS/IBS alteram
 > materialmente o calculo.
 
 > **PA-06** — nunca modelar cenarios sem travar o regime tributario do ano.

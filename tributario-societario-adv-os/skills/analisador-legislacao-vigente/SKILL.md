@@ -64,11 +64,15 @@ Critico durante a transicao CBS/IBS (2026-2033):
 | Ano do fato gerador | Regime aplicavel |
 |---------------------|-----------------|
 | ate 2026 | PIS/COFINS integrais; CBS 0,9%/IBS 0,1% so de teste |
-| 2027 | CBS plena. PIS e COFINS extintos. IPI zerado (salvo ZFM). IS cobrado. |
+| 2027, ate 28/02 | PIS/COFINS, IPI e IOF-Seguros mantidos; CBS 10,4%/IBS 0,1% destacados so como teste |
+| 2027, a partir de 01/03 | CBS 10,4%, IBS 0,1% e IS cobrados. PIS e COFINS extintos. IPI zerado (salvo ZFM). |
 | 2028 | CBS consolidada; ICMS/ISS integrais; IBS em aliquota-teste |
 | 2029-2032 | Transicao gradual: ICMS/ISS reduzem e IBS sobe progressivamente — [VERIFICAR percentuais exatos de cada ano na LC 214/2025 / EC 132/2023] |
 | 2033+ | ICMS e ISS extintos. Modelo pleno CBS+IBS+IS |
 
+> Inicio da cobranca em 01/03/2027: comunicado conjunto RFB/CGIBS de 23/12/2026, por acordo no STF ainda sujeito a
+> referendo do Plenario `[VERIFICAR]`. A LC 214/2025 ainda traz 01/01/2027. Detalhe em `reforma-tributaria-transicao`.
+>
 > Base: EC 132/2023 + LC 214/2025 (regulamentacao infralegal pendente — reverificar a cada uso).
 
 ### Passo 6 — Verificar infralegais/locais

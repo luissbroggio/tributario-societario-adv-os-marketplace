@@ -60,8 +60,9 @@ apurado no ajuste anual — saldo credor utilizavel como compensacao ou pedido d
 
 **PIS/COFINS nao-cumulativo:** creditos de insumos, depreciacoes, energia, alugueis, fretes
 nao aproveitados em periodos anteriores. Verificar escrituracao correta na EFD-Contribuicoes.
-[VERIFICAR regras de aproveitamento de saldo credor de PIS/COFINS apos extincao em 2026/2027
-— LC 214/2025 deve conter disposicoes transitorias].
+[VERIFICAR regras de aproveitamento de saldo credor de PIS/COFINS apos a extincao, em 01/03/2027
+— LC 214/2025 e ajuste da instrucao normativa da RFB]. Creditos de janeiro e fevereiro de 2027 poderao ser apropriados
+no calculo da CBS devida a partir de marco (comunicado conjunto RFB/CGIBS de 23/12/2026).
 
 **Contribuicoes previdenciarias:** empresas com exclusao de parcelas indevidas da base de
 calculo das contribuicoes (ex.: tercos de ferias, FGTS sobre aviso previo [VERIFICAR teses
