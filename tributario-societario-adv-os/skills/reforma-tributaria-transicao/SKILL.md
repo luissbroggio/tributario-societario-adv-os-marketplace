@@ -42,11 +42,11 @@ Entrega: cronograma datado por ano do fato gerador + coexistencia de regimes em 
 
 ## 2. BALIZA OBRIGATORIA: ANO DO FATO GERADOR (PA-06)
 
-Todo raciocinio desta skill parte do ano do fato gerador, nao de "hoje":
+Todo raciocinio desta skill parte do ano do fato gerador, nao de "hoje" (em 2027, tambem do mes: a virada e em 01/03):
 
 ```
 REFORMA TRIBUTARIA — BALIZA TEMPORAL
-Ano do fato gerador: [AAAA]
+Ano do fato gerador: [AAAA] (se 2027: [MM/AAAA])
 Regime aplicavel no ano: [ver tabela secao 3]
 Incerteza normativa: LC 214/2025 tem regulamentacoes infralegais pendentes [VERIFICAR]
 ```
@@ -63,10 +63,15 @@ Incerteza normativa: LC 214/2025 tem regulamentacoes infralegais pendentes [VERI
 | Ano | Regime vigente | Eventos criticos |
 |-----|---------------|-----------------|
 | **2026** | Ano-teste. CBS 0,9% e IBS 0,1% sao destacados nas notas fiscais mas SEM cobranca efetiva. PIS/COFINS integrais. ICMS e ISS integrais. | Empresas devem destacar CBS/IBS mesmo sem pagar — obrigacao acessoria. |
-| **2027** | **CBS cheia. PIS e COFINS EXTINTOS.** IPI zerado (exceto ZFM). Imposto Seletivo passa a ser cobrado sobre bens prejudiciais. ICMS e ISS permanecem. | Virada grande — modelos de credito PIS/COFINS migram para CBS. |
+| **2027 — jan e fev (ate 28/02)** | PIS/COFINS, IPI e IOF-Seguros **continuam**, no regime atual. CBS (10,4%) e IBS (0,1%) destacados na nota como **teste, sem cobranca**. ICMS e ISS permanecem. | Simples fora do regime regular de CBS/IBS nao precisa destacar ate 28/02. Erro de destaque nao responsabiliza, se cumprido o Programa de Conformidade (Ato Conjunto RFB/CGIBS 5/2026). |
+| **2027 — a partir de 01/03** | **Inicio da cobranca de CBS, IBS (0,1%) e Imposto Seletivo.** CBS substitui PIS/COFINS. IPI zerado (exceto ZFM). ICMS e ISS permanecem. | Virada grande — modelos de credito PIS/COFINS migram para CBS. |
 | **2028** | CBS consolidada. ICMS e ISS permanecem integrais. IBS em aliquota-teste. | Coexistencia CBS + ICMS/ISS. |
 | **2029-2032** | Transicao gradual IBS/ICMS/ISS. IBS sobe, ICMS e ISS descem em percentuais anuais. | **Percentuais exatos: [VERIFICAR percentuais na LC 214/2025]** — sao disputados e sujeitos a regulamentacao infralegal. |
 | **2033** | ICMS e ISS extintos. Modelo pleno CBS+IBS+IS. | Reforma concluida. |
+
+> **Adiamento de 01/01 para 01/03/2027:** comunicado conjunto RFB/CGIBS de 23/12/2026 (https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria), em cumprimento a acordo
+> homologado pelo relator em ADIs no STF, com eficacia imediata e **sujeito a referendo do Plenario**. O texto da LC 214/2025
+> ainda traz 01/01/2027 (ex.: art. 347). Antes de peca ou parecer: `[VERIFICAR referendo do STF e atos de adequacao da RFB/CGIBS]`.
 
 > **Alerta de incerteza:** os percentuais da transicao 2029-2032 constam da LC 214/2025 mas
 > regulamentacoes infralegais ainda estavam pendentes em maio/2026. **Nao cravar percentuais
@@ -75,8 +80,8 @@ Incerteza normativa: LC 214/2025 tem regulamentacoes infralegais pendentes [VERI
 ### 3.2 Natureza juridica dos tributos
 
 **CBS (Contribuicao sobre Bens e Servicos):** substitui PIS e COFINS. Competencia federal.
-Nao-cumulativa por design. Base ampla. Aliquota referencia a ser definida em regulamento
-`[VERIFICAR aliquota de referencia CBS na LC 214/2025]`.
+Nao-cumulativa por design. Base ampla. Aliquota de referencia para 2027: 10,5% (Resolucao do Senado 61/2026); com a
+reducao de 0,1 ponto do art. 347 da LC 214/2025, a aliquota aplicada e 10,4%. Conferir os atos antes de citar.
 
 **IBS (Imposto sobre Bens e Servicos):** substitui ICMS e ISS. Competencia dual
 (estados + municipios), gerido pelo Comite Gestor do IBS. Nao-cumulativo. Aliquota = soma
@@ -94,14 +99,16 @@ Monofasico. Nao gera credito para outros tributos.
 ### 4.1 O que coexiste e quando
 
 No periodo de transicao, podem coexistir obrigacoes de **dois sistemas tributarios simultaneos**:
-- Apurar e recolher PIS/COFINS (ate 2026 inclusive) E destacar CBS/IBS (2026 sem cobranca).
-- A partir de 2027: CBS substitui PIS/COFINS; ICMS/ISS permanecem ate 2032 decrescendo.
-- Creditos de PIS/COFINS existentes em 31/12/2026: verificar regras de aproveitamento pelo
+- Apurar e recolher PIS/COFINS (fatos geradores ate 28/02/2027) E destacar CBS/IBS (sem cobranca ate a mesma data).
+- A partir de 01/03/2027: CBS substitui PIS/COFINS; ICMS/ISS permanecem ate 2032 decrescendo.
+- Creditos de PIS/COFINS existentes em 28/02/2027: verificar regras de aproveitamento pelo
   regime CBS `[VERIFICAR regras de credito remanescente na LC 214/2025]`.
 
 ### 4.2 Creditos de PIS/COFINS pre-extincao
 
-Saldos credores de PIS/COFINS apurados ate 31/12/2026 (ultimo exercicio com esses tributos):
+Saldos credores de PIS/COFINS apurados ate 28/02/2027 (ultimo periodo com esses tributos):
+- Creditos de janeiro e fevereiro de 2027 poderao ser apropriados no calculo da CBS devida a partir de marco (comunicado
+  de 23/12/2026) `[VERIFICAR ajuste da instrucao normativa da RFB]`.
 - Regras de compensacao/ressarcimento pre-extincao ou conversao em credito CBS
   `[VERIFICAR disposicoes transitorias da LC 214/2025]`.
 - Prazo para aproveitamento: `[VERIFICAR]`.
@@ -109,7 +116,9 @@ Saldos credores de PIS/COFINS apurados ate 31/12/2026 (ultimo exercicio com esse
 
 ### 4.3 Obrigacoes acessorias no periodo de transicao
 
-- Ano-teste 2026: destacar CBS e IBS nas NF-e mesmo sem cobranca.
+- Periodo de teste (2026 e ate 28/02/2027): destacar CBS e IBS nos documentos fiscais mesmo sem cobranca, conforme o
+  cronograma do Ato Conjunto RFB/CGIBS 4/2026 e alteracoes. Desde 01/01/2027, com as aliquotas reais (10,4% e 0,1%).
+- Janeiro e fevereiro de 2027: manter as escrituracoes de PIS/COFINS, IPI e IOF-Seguros.
 - SPED/EFD-Contribuicoes: verificar formato de escrituracao durante transicao
   `[VERIFICAR instrucoes RFB e Comite IBS]`.
 - Faturamento internacional: CBS incide sobre importacoes; verificar credito na cadeia.
@@ -192,4 +201,4 @@ a substituicao de ISS/ICMS pelo IBS em cada atividade.
 `mitigacao-de-risco-fiscal` (Tier 4), `suprema-corte-empresarial` (R1-R4 obrigatorio).
 
 **Sem esta skill:** empresa modelando carga tributaria com PIS/COFINS para fatos geradores
-2027+ — erro material que invalida o planejamento e os contratos de longo prazo.
+a partir de 01/03/2027 — erro material que invalida o planejamento e os contratos de longo prazo.

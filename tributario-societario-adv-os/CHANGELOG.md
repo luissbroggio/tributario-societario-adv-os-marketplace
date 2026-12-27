@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.4] — 2026-12-27
+
+### O que muda para quem já instalou
+- Nada a fazer além de atualizar o plugin.
+
+### Corrigido
+- Reforma tributária: a skill `reforma-tributaria-transicao` passa a indicar a cobrança de CBS, IBS e Imposto Seletivo a partir de 01/03/2027 (comunicado RFB/CGIBS de 23/12/2026) e as alíquotas de 2027.
+
 ## [0.1.3] — 2026-11-22
 
 ### O que muda para quem já instalou
